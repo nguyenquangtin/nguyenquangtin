@@ -1,31 +1,30 @@
-### Xin chào /[sɨn˧˧ caːw˨˩]/ (Hi there) 👋
+### Hi, I'm Tony Tin Nguyen 👋
 
-##### I'm a Software Engineer at Danang, Vietnam
+**Technical Architect & AI Applied Engineer** · Da Nang, Vietnam 🇻🇳
 
-- 🏡 I’m currently working as Head of Tech Partnership at [Ecomdy Media](https://ecomdymedia.com/) - an [TikTok Marketing Partner](https://partners.tiktok.com/partner-details/7047014454382297089/pc/en?rid=evvl6u5prse) with [case study](https://www.tiktok.com/business/en-US/inspiration/ecomdy-media?)
-- 🌳 I'm currently using
-  -  [VueJS](https://vuejs.org/) + [NextJS](https://react.dev/)
-  -  [Nuxt](https://nuxtjs.org/) + [NextJS](https://nextjs.org/)
-  -  [Vercel](https://vercel.com/) + [Netlify](https://www.netlify.com/)
-  -  [Supabase](https://supabase.com/) + [Firebase](https://firebase.google.com/)
-  -  [JAM stack](https://jamstack.org/)
-  -  [Vue Storefront](https://www.vuestorefront.io/)
-  -  [Solana Web3](https://solana-labs.github.io/solana-web3.js/),
-  -  [Wordpress](https://wordpress.org/)
-  -  [NestJS](https://nestjs.com/)
-- ⚙️ I use daily: `.ts`, `.js`, `.php`, `.html`, `.css`, `.sketch`, `figma`
-- 🛠️ [Cursor](https://cursor.com/) + [VsCode](https://code.visualstudio.com/) + [WebStorm](https://www.jetbrains.com/webstorm/)
-- 🌍 I'm mostly active within the [Google Developer Mientrung](https://gdgmientrung.com/) and [Laravue](https://github.com/tuandm/laravue)
-- 💬 Ask me about **frontend stuff**, **UX**, **Ecommerce**
-- 📫 How to reach me: [Twitter](https://twitter.com/nguyenquangtin) [LinkedIn](https://www.linkedin.com/in/tonytinnguyen/) [Facebook](https://www.facebook.com/nguyenquangtin)
-- ⚡ Fun fact: We have a developer team named Cipherpols which everyone has a nickname as One Piece character. Guess what is my nickname?
+I design and ship production platforms, and lately, production LLM systems: RAG, agents, MCP, model routing and LLM serving. 19+ years in software engineering, ex-CTO.
 
-<a href='https://github.com/marketplace/actions/quote-readme'>
-<!--STARTS_HERE_QUOTE_README-->
-<i>❝“Computer viruses are an urban legend.”— Peter Norton, 1988   ❞</i>
-<!--ENDS_HERE_QUOTE_README-->
-</a>
+- 🏗️ **Ex-CTO, Ecomdy Media** (2022 to 2026): grew annual ad spend through our TikTok marketing platforms from $200K to 8 figures, then led Tech Partnership & Platform Solutions
+- 🤖 **Now building:** LLM routing, eval and serving (local vs cloud), agent tooling on Claude Code and MCP
+- 🌏 **Ecosystem:** deep TikTok for Business / Marketing API experience, partner work with TikTok teams in China and Southeast Asia; earlier engineering years in Singapore
+- 🧑‍⚖️ Judge at AI Riser Vietnam 2026 (GDG), long-time member of [GDG Mien Trung](https://gdgmientrung.com/)
+- 🎓 Claude Partner Badge (Claude Code), Anthropic
+- 💼 **Open to:** Technical Architect / Tech Lead and Forward Deployed / AI Applied Engineer roles, remote or Da Nang
 
----
+### 🧰 Stack
 
-![Quote](https://raw.githubusercontent.com/nguyenquangtin/nguyenquangtin/master/banner2.jpg)
+**AI / LLM:** Python · RAG · embeddings & vector DBs · MCP · agents · vLLM · eval (RAGAS) · observability  
+**Platform:** TypeScript · Node / NestJS · Nuxt / Vue · Next.js · Supabase · PostgreSQL · Vercel  
+**Tools:** Claude Code · Cursor · Obsidian
+
+### 📌 Featured
+
+<!-- Uncomment when llm-stack-lab is public:
+- [**llm-stack-lab**](https://github.com/nguyenquangtin/llm-stack-lab): Ads Copilot capstone. Local vs cloud LLM routing, eval and serving experiments
+-->
+- [**da-nang-dragon-bridge**](https://github.com/nguyenquangtin/da-nang-dragon-bridge): pixel-art Da Nang at night for the Claude desktop app
+- [**laravue**](https://github.com/tuandm/laravue): open-source admin dashboard built on Laravel, Vue.js and Element UI, co-built with [Tuan Duong](https://github.com/tuandm)
+
+### 📫 Find me
+
+[Website](https://www.nguyenquangtin.com/) · [Blog: Coder Horizon](https://coderhorizon.com/) · [LinkedIn](https://www.linkedin.com/in/tonytinnguyen/) · [X](https://x.com/nguyenquangtin) · [Email](mailto:nguyenquangtin@gmail.com)
